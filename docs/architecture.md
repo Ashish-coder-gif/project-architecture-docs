@@ -33,3 +33,4 @@ Client → Router → Controller → Service → Model → Database → Controll
 - Small focused modules
 ~
 [200~EOF
+# Updated Architecture Overview Header
